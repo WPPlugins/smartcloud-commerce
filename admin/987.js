@@ -1,0 +1,1 @@
+"use strict";(globalThis.webpackChunk_smart_cloud_commerce_admin||=[]).push([[987],{987(e,r,t){t.r(r),t.d(r,{default:()=>m}),t(609);var c=t(790),s=t(723),a=t(761);function m(e){return(0,a.jsx)(c.Alert,{children:(0,s.__)("These settings are managed through the WP Suite Commerce service.","smartcloud-commerce")})}}}]);

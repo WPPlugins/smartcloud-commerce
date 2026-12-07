@@ -4,7 +4,7 @@ Tags: stripe, payments, subscriptions, ecommerce, access control
 Requires at least: 6.9
 Tested up to: 7.2
 Requires PHP: 8.1
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: MIT
 License URI: https://mit-license.org/
 Text Domain: smartcloud-commerce
@@ -113,11 +113,14 @@ Stripe is a trademark of Stripe, Inc. WordPress is a trademark of the WordPress 
 
 == Source & Build ==
 
-**Commerce frontend build source.** The [SmartCloud Commerce 1.0.0 source](https://github.com/smartcloudsol/commerce/tree/1.0.0) contains the readable free JavaScript and TypeScript source, dependency manifests, lockfile and build tools. From the repository root, use Node 24 and npm 11 and run `npm ci --ignore-scripts` followed by `npm run build`. The build produces the assets in `main/dist`, `admin/dist` and `blocks/dist` used by the installable plugin. The installable ZIP includes the readable PHP source.
+**Commerce frontend build source.** The [SmartCloud Commerce source](https://github.com/smartcloudsol/commerce) contains the readable JavaScript and TypeScript source, dependency manifests, lockfile and build tools. From the repository root, use Node 24 and npm 11 and run `npm ci --ignore-scripts` followed by `WPSUITE_PREMIUM=true npm run build`. The build produces the assets in `main/dist`, `admin/dist` and `blocks/dist` used by the installable plugin. The installable ZIP includes the readable PHP source.
 
 **Shared WP Suite Hub.** The Hub handles site connections, licence and configuration delivery, and shared WordPress admin components. Its [source and build tools are on GitHub](https://github.com/smartcloudsol/hub-for-wpsuiteio). WordPress loads the bundled Hub from `smartcloud-wpsuite/`.
 
 == Changelog ==
+
+= 1.0.1 =
+* Include Commerce service settings in the standard release and distinguish active Stripe features from archived features.
 
 = 1.0.0 =
 * Initial release.
